@@ -1,0 +1,26 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*~
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Pacotes de deploy e arquivos compactados
+*.zip
+*.tar.gz
+*.rar
+
+# Logs e dados sensiveis
+*.log
+.env
+.env.*
+*.pem
+*.key
+
+# Claude Code
+.claude/
